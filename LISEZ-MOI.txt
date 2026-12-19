@@ -1,0 +1,38 @@
+MES MENUS DE SAISON — VERSION SYNCHRONISÉE SANS MOT DE PASSE
+
+Cette version utilise UNIQUEMENT Netlify (hébergement, fonctions et Netlify Blobs).
+Sur le site publié, les recettes, menus et critères sont partagés entre ordinateur et téléphone.
+L’application actualise les données lorsqu’on revient sur l’onglet ou clique sur « Actualiser ».
+
+IMPORTANT : SANS MOT DE PASSE, TOUTE PERSONNE CONNAISSANT L’ADRESSE DU SITE PEUT MODIFIER OU SUPPRIMER LES DONNÉES. Ce n'est pas un espace privé. Évitez toute donnée personnelle.
+
+INSTALLATION / MISE À JOUR DU SITE NETLIFY EXISTANT :
+
+1. Décompressez ce ZIP sur votre ordinateur.
+2. Installez Node.js (https://nodejs.org) si besoin.
+3. Ouvrez l’Explorateur Windows dans le dossier « mes-menus-synchronises » (celui où il y a package.json).
+4. Dans la barre d’adresse de l’Explorateur tapez cmd et appuyez sur Entrée.
+5. Exécutez ces commandes UNE PAR UNE :
+
+   npm install
+   npx netlify login
+   npx netlify link
+   npx netlify deploy --prod --build
+
+Lors de « netlify link », sélectionnez votre site existant, pas un nouveau.
+La variable MENUS_ADMIN_CODE n’est plus utilisée ; vous pouvez la supprimer.
+
+ATTENTION : Glisser seulement le dossier public sur Netlify N’INSTALLE PAS les fonctions serveur.
+Cette version NE PEUT PAS se synchroniser via un simple dépôt de public/index.html ou un ZIP statique.
+
+VÉRIFICATION :
+Sur le site en ligne, la barre en haut doit afficher « ☁ Synchronisé ».
+Sur l’ordinateur, modifiez un repas. Sur le téléphone, ouvrez le même lien puis appuyez sur « Actualiser ».
+Le changement doit être visible.
+Si « Synchronisation indisponible » apparaît, vérifiez que la fonction state figure dans Netlify > Logs > Functions et que le déploiement a utilisé les commandes ci-dessus.
+
+MODE LOCAL : double-cliquer sur public/index.html permet d’essayer, mais le mode local ne se synchronise pas.
+
+CONSERVATION DES ANCIENNES DONNÉES : les menus enregistrés uniquement dans le navigateur par la précédente version n’apparaîtront pas automatiquement sur le site partagé. Ils sont encore dans l’ancien stockage du navigateur. Une migration ou un import spécifique pourra être nécessaire.
+
+COÛTS : l'offre Netlify Free a des quotas d'utilisation ; surveiller les limites dans Netlify.

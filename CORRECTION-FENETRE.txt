@@ -1,0 +1,1 @@
+Correction : la fenêtre de recette utilise désormais une couche fixe au lieu de la balise native dialog. Les sélections à la souris ne ferment plus la fenêtre ; seules la croix et la validation la ferment.

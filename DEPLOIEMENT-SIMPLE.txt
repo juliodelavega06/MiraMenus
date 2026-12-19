@@ -1,0 +1,12 @@
+MES MENUS - DEPLOIEMENT SIMPLE SUR NETLIFY
+
+1) Connectez-vous a https://app.netlify.com
+2) Allez dans https://app.netlify.com/drop
+3) Deposez le dossier COMPLET « mes-menus-deploiement-simple » (celui qui contient netlify.toml, package.json, public et netlify). Ne deposez pas le dossier public tout seul.
+4) Attendez la fin du deploiement et ouvrez le lien fourni.
+5) Testez l'adresse https://VOTRE-SITE.netlify.app/api/state?kind=recipes : elle doit retourner un JSON avec une cle data. Sinon la fonction serveur n'a pas ete deployee, et la synchronisation n'est pas active.
+6) Sur votre ordinateur, creez un menu. Ouvrez le meme site sur le telephone et actualisez pour verifier la synchronisation.
+
+IMPORTANT : Sans mot de passe, toute personne possedant l'adresse du site peut modifier ou supprimer vos donnees.
+
+Netlify peut preparer un projet depose via Drop lorsque vous etes connectee. Cependant ce mode n'est pas teste en direct sur votre compte. Si la fonction serveur n'est pas publiee, il faudra une autre methode de deploiement.

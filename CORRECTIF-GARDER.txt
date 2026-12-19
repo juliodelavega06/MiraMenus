@@ -1,0 +1,16 @@
+CORRECTIF DU BOUTON « GARDER » - 13 NOVEMBRE 2026
+
+Avant : le bouton ne conservait le plat que pendant une regeneration de la meme semaine.
+Maintenant : cliquer sur « Garder » (♧) reporte le plat au MEME JOUR et au MEME REPAS de la semaine suivante.
+
+- Un plat garde reste en place si vous regénérez la semaine actuelle.
+- Quand vous allez a la semaine suivante, le plat est reporte automatiquement.
+- Si vous générez directement la semaine suivante, il est reporte avant la generation.
+- Un plat choisi manuellement la semaine suivante ne sera pas ecrase.
+- Le report est ponctuel : un plat reporte ne se reporte pas indefiniment sur toutes les semaines.
+- Vous pouvez cliquer à nouveau sur le bouton pour annuler le report de la semaine suivante.
+
+MISE A JOUR : dans Netlify > votre projet > Deploys, redéployer le dossier complet du projet.
+ATTENTION : Ne supprimez pas le projet existant, ni les données stockées en ligne.
+Ne transférez pas uniquement public si vous voulez aussi la partie serveur.
+Verification de syntaxe JS effectuee. Synchronisation reelle à verifier sur le site publie.

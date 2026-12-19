@@ -1,0 +1,1 @@
+Correctif : les fenêtres de recette ne se ferment plus lorsque la souris clique sur un champ ou une liste déroulante. La croix ferme la fenêtre et Enregistrer valide la recette.

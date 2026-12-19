@@ -1,0 +1,1 @@
+Correction de la fenêtre Ajouter une recette : Entrée dans un champ ne ferme plus la fenêtre et le clic intérieur ne peut plus la fermer. Pour déployer sur Netlify : utiliser le dossier complet du projet. Attention : sur Netlify Drop seul le dossier public peut être publié sans les fonctions serveur selon la méthode de déploiement ; vérifier la synchronisation.
